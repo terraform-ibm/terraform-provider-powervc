@@ -1,0 +1,9 @@
+# image_name, image_disk_gb, network_name, scg_name and availability_zone are
+# discovered from your PowerVC by `source ../setup-env.sh`.
+
+vm_name             = "capture-demo-vm"
+captured_image_name = "captured-demo-image-001"   # unique per apply
+captured_image_metadata = {
+  purpose = "example-capture"
+}
+capture_timeout = "30m"

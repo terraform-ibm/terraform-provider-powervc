@@ -1,0 +1,25 @@
+# The VM the actions run on (from the PowerVC UI or `openstack server list`).
+vm_id = "00000000-0000-0000-0000-000000000000"
+
+# power_on with a boot string (the VM must be shut off):
+# bootstring = "network"
+
+# IBM i boot mode:
+# ipl_mode    = "d"
+# keylock_pos = "manual"
+
+# IBM i network boot, one of:
+# netboot_nfs = {
+#   server_ip_address = "192.0.2.20"
+#   server_directory  = "/export/ibmi/I_BASE_01"
+# }
+# netboot_iscsi = {
+#   target_ip_address = "192.0.2.30"
+#   target_name       = "iqn.2026-01.com.example:tape1"
+#   initiator_name    = "iqn.2026-01.com.example:ibmi-vm"
+#   target_port       = "3260"
+# }
+# remove_netboot = true
+
+# evacuate target (null: PowerVC picks):
+# evacuate_host = "828422A_10ABCDE"

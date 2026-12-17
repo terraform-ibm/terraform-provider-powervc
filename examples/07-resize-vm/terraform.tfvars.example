@@ -1,0 +1,16 @@
+# image_name, image_disk_gb, network_name, scg_name and availability_zone are
+# discovered from your PowerVC by `source ../setup-env.sh`.
+
+vm_name    = "resize-demo-vm"
+vcpus      = 1
+proc_units = 0.1
+memory_mb  = 4096
+
+# To resize without RMC: power_state = "shutoff", apply; change the size,
+# apply; power_state = "active", apply.
+power_state = "active"
+
+# Room to grow later while running (needs RMC):
+# max_vcpus      = 2
+# max_proc_units = 0.5
+# max_memory_mb  = 8192

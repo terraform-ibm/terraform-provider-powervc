@@ -1,0 +1,5 @@
+# image_name, image_disk_gb, network_name, scg_name and availability_zone are
+# discovered from your PowerVC by `source ../setup-env.sh`.
+
+vm_name  = "pin-demo-vm"
+pin_mode = "softpin"   # softpin | hardpin | nopin

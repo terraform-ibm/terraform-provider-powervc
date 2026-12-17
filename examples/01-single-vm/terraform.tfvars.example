@@ -1,0 +1,31 @@
+# image_name, image_disk_gb, network_name, scg_name and availability_zone are
+# discovered from your PowerVC by `source ../setup-env.sh`. Set them here only
+# to override the discovered values.
+
+vm_name    = "pvc-single-vm"
+vcpus      = 1
+proc_units = 0.1
+memory_mb  = 4096
+
+# Optional PowerVM settings (PowerVC defaults when unset):
+# min_vcpus               = 1
+# max_vcpus               = 2
+# min_proc_units          = 0.05
+# max_proc_units          = 1
+# min_memory_mb           = 2048
+# max_memory_mb           = 8192
+# dedicated_proc          = false
+# uncapped                = true
+# shared_weight           = 128
+# availability_priority   = 127
+# processor_compatibility = "default"
+# srr_capability          = true
+
+# fixed_ip       = "x.x.x.x"   # omit to take the next free IP from the pool
+# ssh_public_key = "ssh-ed25519 AAAA..."
+
+metadata = {
+  managed_by = "pvc-example"
+}
+tags        = ["pvc-example"]
+power_state = "active"

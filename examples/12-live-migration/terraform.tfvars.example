@@ -1,0 +1,10 @@
+# Lab values (see RUNNING.md, step 4).
+image_name        = "<image whose storage pool is up>"
+image_disk_gb     = 100
+network_name      = "<network>"
+scg_name          = "Any host, all VIOS"
+availability_zone = "Default Group"
+
+# A live migration needs 2 or more migratable hosts; with fewer the example
+# deploys the VM and skips the migration (see migration_status).
+# target_host = "828422A_215E28V"   # hypervisor hostname; null: PowerVC picks

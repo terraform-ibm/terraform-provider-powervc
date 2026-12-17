@@ -1,0 +1,10 @@
+# image_name, image_disk_gb, network_name, scg_name and availability_zone are
+# discovered from your PowerVC by `source ../setup-env.sh`.
+
+source_vm_name = "clone-source-vm"
+clone_vm_name  = "cloned-vm"
+# clone_flavor_name = "small"     # omit to keep the source VM's size
+# clone_fixed_ip    = "x.x.x.x"   # omit to take the next free IP
+clone_metadata = {
+  cloned_by = "pvc-example"
+}

@@ -1,0 +1,7 @@
+# All values are discovered from your PowerVC by `source ../setup-env.sh`.
+# Set them here only to override the discovered values.
+# image_name        = "..."
+# flavor_name       = "tiny"
+# network_name      = "..."
+# scg_name          = "..."
+# availability_zone = "..."

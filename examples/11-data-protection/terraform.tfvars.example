@@ -1,0 +1,7 @@
+name_prefix = "dp-example-"
+volume_size = 1
+# volume_type = "my storage template"   # omit for the default template
+
+# Needs a cinder-backup service (discovery: PVC_BACKUP_SUPPORTED).
+enable_backup   = false
+restore_timeout = "60m"

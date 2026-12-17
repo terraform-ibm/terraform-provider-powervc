@@ -1,0 +1,12 @@
+# image_name, image_disk_gb, network_name, scg_name and availability_zone are
+# discovered from your PowerVC by `source ../setup-env.sh`.
+# The console needs a NovaLink-managed host. On an HMC-managed host the VM is
+# still deployed and the console is skipped (see the console_status output).
+
+# Only when PowerVC has several hosts. The hypervisor hostname (machine type +
+# serial, e.g. 900922A_7891BA0), not the UI display name (e.g. p_55).
+# NovaLink hosts report manager_type "pvm", HMC hosts "hmc".
+# console_host = "900922A_7891BA0"
+
+vm_name      = "console-demo-vm"
+console_type = "novnc"

@@ -1,0 +1,10 @@
+# image_name, image_disk_gb, network_name, scg_name and availability_zone are
+# discovered from your PowerVC by `source ../setup-env.sh`.
+
+vm_name     = "lock-demo-vm"
+lock_reason = "Month-end close: don't touch"
+
+# Optional settings change after deploy (PowerVC updateExtraSpecAttr):
+# lpar_placement            = 4
+# min_affinity_score        = 80
+# min_affinity_score_action = "warn"

@@ -1,0 +1,21 @@
+# image_name, image_disk_gb, network_name, scg_name and availability_zone are
+# discovered from your PowerVC by `source ../setup-env.sh`. Set them here only
+# to override the discovered values.
+
+name_prefix = "demo-"
+
+vms = {
+  "web-1" = { role = "web" }
+  "web-2" = { role = "web" }
+  "app-1" = { role = "app", vcpus = 2, proc_units = 0.2, memory_mb = 8192 }
+}
+
+# One server group per role. Use soft policies on a single-host PowerVC.
+role_placement = {
+  web = "soft-anti-affinity"
+}
+
+# Free processing units on the host (GET /os-hypervisors/detail:
+# proc_units - proc_units_reserved - proc_units_used). Fails the plan early
+# if the VMs need more.
+# max_total_proc_units = 1.0
