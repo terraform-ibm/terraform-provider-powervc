@@ -40,9 +40,8 @@ if source "${_repo_root}/powervc/scripts/discover-lab.sh"; then
   : "${TF_VAR_scg_name:=${OS_SCG_NAME:-}}"
   : "${TF_VAR_availability_zone:=${PVC_AVAILABILITY_ZONE:-}}"
   : "${TF_VAR_image_disk_gb:=${PVC_IMAGE_DISK_GB:-}}"
-  : "${TF_VAR_enable_backup:=${PVC_BACKUP_SUPPORTED:-false}}"
   export TF_VAR_image_name TF_VAR_flavor_name TF_VAR_resize_flavor_name TF_VAR_network_name \
-    TF_VAR_scg_name TF_VAR_availability_zone TF_VAR_image_disk_gb TF_VAR_enable_backup
+    TF_VAR_scg_name TF_VAR_availability_zone TF_VAR_image_disk_gb
   echo "==> examples will use: image='${TF_VAR_image_name}' flavor='${TF_VAR_flavor_name}'" \
     "network='${TF_VAR_network_name}' scg='${TF_VAR_scg_name}' zone='${TF_VAR_availability_zone}'"
 else
